@@ -1,0 +1,73 @@
+# ==============================================================================
+# LUX_ALACRITTY CONFIG (Gruvbox Dark / wall1.png Minimalist)
+# ==============================================================================
+
+[window]
+opacity = 0.95
+# True minimalism: remove the title bar and OS borders
+decorations = "none"
+dynamic_title = true
+
+[window.padding]
+x = 12
+y = 12
+
+# ------------------------------------------------------------------------------
+# Typography (Matching your Qtile font)
+# ------------------------------------------------------------------------------
+[font]
+size = 11.0
+
+[cursor]
+style="Beam"
+
+[font.normal]
+family = "Maple Mono NF"
+style = "Regular"
+
+[font.bold]
+family = "Maple Mono NF"
+style = "Bold"
+
+[font.italic]
+family = "Maple Mono NF"
+style = "Italic"
+
+# ------------------------------------------------------------------------------
+# Color Scheme (Custom low-saturation Gruvbox matching wall1.png)
+# ------------------------------------------------------------------------------
+[colors.primary]
+# Background matches standard Gruvbox dark (`bg`), blending into the wallpaper
+background = "#282828"
+# Foreground text matches the cream tones of the moon/highlights (`moon_light`)
+foreground = "#ebdbb2"
+
+[colors.cursor]
+text = "#282828"
+cursor = "#d79921" # Gruvbox Yellow accent for high visibility
+
+[colors.selection]
+text = "#282828"
+background = "#ebdbb2"
+
+# Standard ANSI Terminal Colors
+[colors.normal]
+black   = "#282828" # bg
+red     = "#cc241d" # red
+green   = "#98971a" # green
+yellow  = "#d79921" # yellow
+blue    = "#458588" # blue
+magenta = "#b16286" # purple
+cyan    = "#689d6a" # aqua
+white   = "#a89984" # text_dim
+
+# Bright ANSI Terminal Colors (Used for syntax highlighting/git)
+[colors.bright]
+black   = "#928374" # gray
+red     = "#fb4934" # bright red
+green   = "#b8bb26" # bright green
+yellow  = "#fabd2f" # bright yellow
+blue    = "#83a598" # bright blue
+magenta = "#d3869b" # bright purple
+cyan    = "#8ec07c" # bright aqua
+white   = "#fbf1c7" # text_bright
